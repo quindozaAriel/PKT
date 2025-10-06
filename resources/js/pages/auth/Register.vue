@@ -33,9 +33,9 @@ import { LoaderCircle } from 'lucide-vue-next';
                         required
                         autofocus
                         :tabindex="1"
-                        autocomplete="name"
-                        name="name"
-                        placeholder="Full name"
+                        autocomplete="first_name"
+                        name="first_name"
+                        placeholder="First name"
                     />
                     <InputError :message="errors.name" />
                 </div>
